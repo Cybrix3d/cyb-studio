@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Politique de confidentialité - CYB Studio</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:40px 20px;color:#1b1f24;background:#fff}h1{font-size:30px}h2{font-size:20px;margin-top:28px}a{color:#0b57d0}</style></head><body>
+<h1>Politique de confidentialité</h1>
+<p>CYB Studio, en vigueur le 29 décembre 2026.</p>
+<p>CYB Studio utilise les services API de YouTube. Les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> et les <a href="https://www.youtube.com/t/terms">conditions d'utilisation de YouTube</a> s'appliquent aussi.</p>
+<h2>Ce que l'outil utilise</h2>
+<p>Le nom et l'identifiant des chaînes de son propriétaire, la liste de leurs vidéos, leurs statistiques et une clé d'accès donnée par Google.</p>
+<h2>Pourquoi</h2>
+<p>Pour publier des vidéos sur ces chaînes et voir ce qui plaît aux gens, afin d'améliorer les prochaines vidéos.</p>
+<h2>Partage</h2>
+<p>Les données ne sont ni vendues ni utilisées pour de la publicité. Elles sont traitées par les services en ligne qui font fonctionner l'outil, dont Claude, d'Anthropic.</p>
+<h2>Conservation</h2>
+<p>Les données sont effacées ou mises à jour dans les 30 jours. Les statistiques peuvent être gardées plus longtemps, tant que l'accès reste autorisé.</p>
+<h2>Retirer l'accès</h2>
+<p>L'accès peut être retiré en tout temps dans les <a href="https://security.google.com/settings/security/permissions">paramètres de sécurité de Google</a>. Les données sont alors effacées dans les 30 jours, ou dans les 7 jours sur demande.</p>
+<h2>Contact</h2>
+<p><a href="mailto:gravityhatesus@gmail.com">gravityhatesus@gmail.com</a></p>
+<p><a href="index.html">Accueil</a></p>
+</body></html>

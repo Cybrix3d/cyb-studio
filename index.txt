@@ -1,0 +1,7 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CYB Studio</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:40px 20px;color:#1b1f24;background:#fff}h1{font-size:30px}h2{font-size:20px;margin-top:28px}a{color:#0b57d0}</style></head><body>
+<h1>CYB Studio</h1>
+<p>CYB Studio est un outil privé. Son propriétaire s'en sert pour publier des vidéos sur ses propres chaînes YouTube et pour lire leurs statistiques.</p>
+<p>Il n'est pas offert au public et n'accepte pas d'inscriptions.</p>
+<p>L'outil utilise les services API de YouTube. En l'utilisant, on accepte les <a href="https://www.youtube.com/t/terms">conditions d'utilisation de YouTube</a>.</p>
+<p><a href="confidentialite.html">Politique de confidentialité</a></p>
+</body></html>
